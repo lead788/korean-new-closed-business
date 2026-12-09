@@ -1,0 +1,53 @@
+{
+  "name": "korean-new-closed-business",
+  "version": "1.0.0",
+  "description": "새로 생긴 사업자·법인과 휴업·폐업으로 바뀐 사업자를 찾는 Node.js 라이브러리 | Find newly established and suspended or closed Korean businesses.",
+  "keywords": [
+    "korean",
+    "korea",
+    "new-business",
+    "closed-business",
+    "business-changes",
+    "신설사업자",
+    "신규법인",
+    "폐업사업자",
+    "휴업사업자",
+    "창업기업",
+    "사업자변동",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/biz_search_fresh?utm_source=npm&utm_medium=lib&utm_campaign=korean-new-closed-business",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-new-closed-business.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-new-closed-business/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
