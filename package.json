@@ -1,7 +1,7 @@
 {
   "name": "korean-new-closed-business",
-  "version": "1.0.1",
-  "description": "새로 생긴 사업자·법인과 휴업·폐업으로 바뀐 사업자를 찾는 Node.js 라이브러리 | Find newly established and suspended or closed Korean businesses.",
+  "version": "1.0.2",
+  "description": "새로 생긴 사업자·법인과 휴업·폐업으로 바뀐 사업자를 찾는 Node.js 라이브러리 | Find newly established and suspended or closed Korean businesses. | searchNewBusinesses(), searchClosedBusinesses() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
